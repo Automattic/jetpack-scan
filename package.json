@@ -27,9 +27,9 @@
 		"typecheck": "tsgo --noEmit"
 	},
 	"dependencies": {
-		"@automattic/jetpack-api": "^2.2.7-alpha",
-		"@automattic/jetpack-base-styles": "^2.0.2-alpha",
-		"@automattic/jetpack-components": "^8.0.2-alpha",
+		"@automattic/jetpack-api": "^2.2.7",
+		"@automattic/jetpack-base-styles": "^2.0.2",
+		"@automattic/jetpack-components": "^8.0.2",
 		"@wordpress/api-fetch": "8.1.0",
 		"@wordpress/components": "44.0.0",
 		"@wordpress/dataviews": "22.0.0",
