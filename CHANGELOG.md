@@ -13,6 +13,9 @@ This is an alpha version! The changes listed here are not final.
 - Update dependencies.
 - Update package dependencies.
 
+### Fixed
+- Show the version an automatic update will install in the fix description.
+
 ## [1.5.6] - 2026-11-30
 ### Changed
 - Update dependencies. [#55587]
