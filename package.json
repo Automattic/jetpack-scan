@@ -28,7 +28,7 @@
 	},
 	"dependencies": {
 		"@automattic/jetpack-api": "^2.2.8-alpha",
-		"@automattic/jetpack-base-styles": "^2.0.2",
+		"@automattic/jetpack-base-styles": "^2.0.3-alpha",
 		"@automattic/jetpack-components": "^10.0.0-alpha",
 		"@wordpress/api-fetch": "8.2.0",
 		"@wordpress/components": "45.0.0",
