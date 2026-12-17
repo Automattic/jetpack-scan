@@ -29,7 +29,7 @@
 	"dependencies": {
 		"@automattic/jetpack-api": "^2.2.8",
 		"@automattic/jetpack-base-styles": "^2.0.3",
-		"@automattic/jetpack-components": "^10.0.2-alpha",
+		"@automattic/jetpack-components": "^10.0.2",
 		"@wordpress/api-fetch": "8.2.0",
 		"@wordpress/components": "45.0.0",
 		"@wordpress/dataviews": "22.1.0",
